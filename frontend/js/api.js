@@ -4,6 +4,12 @@ const PM = (() => {
     const GUEST_BUDGET_KEY = 'primemart_guest_budget';
     const GUEST_RECENT_KEY = 'primemart_guest_recent';
 
+    function resolveUrl(url) {
+        const base = (window.PRIMEMART_API_BASE || '').replace(/\/+$/, '');
+        if (!base || /^https?:\/\//i.test(url)) return url;
+        return base + url;
+    }
+
     function getCookie(name) {
         const match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
         return match ? decodeURIComponent(match[2]) : null;
@@ -13,7 +19,7 @@ const PM = (() => {
         let token = getCookie('XSRF-TOKEN');
         if (!token) {
             try {
-                const res = await fetch('/api/csrf', { credentials: 'include' });
+                const res = await fetch(resolveUrl('/api/csrf'), { credentials: 'include' });
                 if (res.ok) {
                     const data = await res.json();
                     token = data.token;
@@ -34,7 +40,7 @@ const PM = (() => {
             }
         }
 
-        const res = await fetch(url, {
+        const res = await fetch(resolveUrl(url), {
             method,
             headers,
             credentials: 'include',

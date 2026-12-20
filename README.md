@@ -461,13 +461,29 @@ cd PrimeMart
 4. Use the project's existing schema (`database/schema.sql`) and setup instructions.
 5. Load sample data if provided.
 
-### Run the Application
+### Run the Application (Separated `frontend/` & `backend/`)
 
-```bash
+```text
+PrimeMart/
+├── frontend/     # Standalone HTML/CSS/JS/Images (deploy to Vercel / Netlify)
+├── backend/      # Spring Boot 3.3.5 Maven API + Dockerfile (deploy to Render / Railway)
+├── database/     # MySQL 8 schema, sample data & verification queries
+├── docs/         # Architecture, DB design, ER diagram, API & setup docs
+└── screenshots/  # Application screenshots
+```
+
+Start the backend (it also serves `../frontend` locally on port `8080`):
+
+```powershell
+cd c:\projects\PrimeMart\backend
 mvn spring-boot:run
 ```
 
 Open the application at `http://localhost:8080/`.
+
+**Separate Deployment:**
+- **Frontend (`frontend/`):** Deploy to Vercel or Netlify and set `window.PRIMEMART_API_BASE` in `frontend/js/config.js` to your deployed backend URL.
+- **Backend (`backend/`):** Deploy to Render/Railway using `backend/Dockerfile` and set `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, and `PRIMEMART_ALLOWED_ORIGINS`.
 
 **Note:** Update database credentials through local configuration or environment variables. Never commit passwords, API keys or secrets to GitHub.
 
