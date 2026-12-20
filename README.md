@@ -16,39 +16,6 @@ The platform connects customers, store staff and administrators through a centra
 
 ---
 
-## 📑 Table of Contents
-1. [Screenshots](#-screenshots)
-2. [The Real-Life Problem](#-1-the-real-life-problem)
-3. [Project Objectives](#-2-project-objectives)
-4. [Key Features](#-3-key-features)
-5. [End-to-End Workflows](#-4-how-primemart-works--end-to-end-workflow)
-6. [System Architecture](#-5-system-architecture)
-7. [Technology Stack](#-6-technology-stack)
-8. [Security and Data Management](#-7-security-and-data-management)
-9. [Database Overview](#-8-database-and-data-flow)
-10. [Real-World Benefits](#-9-real-world-benefits)
-11. [Future Enhancements](#-10-future-enhancements)
-12. [Installation and Setup](#-11-installation-and-setup)
-13. [Testing](#-12-testing)
-14. [Project Information](#-13-project-information)
-
----
-
-## 📸 Screenshots
-
-### Customer Storefront
-![PrimeMart Customer Storefront](screenshots/01-customer-storefront.jpg)
-
-### Customer Hypermarket Catalogue
-![PrimeMart Customer Catalogue](screenshots/04-customer-catalogue.jpg)
-
-### Admin Dashboard
-![PrimeMart Admin Dashboard](screenshots/02-admin-dashboard.png)
-
-### Staff Product Lookup
-![PrimeMart Staff Product Lookup](screenshots/03-staff-products.png)
-
----
 
 ## 💡 1. The Real-Life Problem
 
@@ -531,6 +498,22 @@ Latest executed result: **`Tests run: 3, Failures: 0, Errors: 0, Skipped: 0 — 
 **Developer:** Anusha Pavani Venneti
 
 **GitHub:** https://github.com/Vennetianusha
+
+---
+
+## 📸 Screenshots
+
+### Customer Storefront
+![PrimeMart Customer Storefront](screenshots/01-customer-storefront.jpg)
+
+### Customer Hypermarket Catalogue
+![PrimeMart Customer Catalogue](screenshots/04-customer-catalogue.jpg)
+
+### Admin Dashboard
+![PrimeMart Admin Dashboard](screenshots/02-admin-dashboard.png)
+
+### Staff Product Lookup
+![PrimeMart Staff Product Lookup](screenshots/03-staff-products.png)
 
 ---
 
