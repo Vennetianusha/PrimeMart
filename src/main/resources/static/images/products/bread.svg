@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#FEF3C7"/>
+  <path d="M58 84 Q58 46 92 46 L148 46 Q182 46 182 84 L182 138 Q182 148 170 148 L70 148 Q58 148 58 138 Z" fill="#B45309"/>
+  <rect x="74" y="66" width="92" height="72" rx="10" fill="#FDE68A"/>
+  <text x="120" y="108" font-family="Segoe UI,Arial" font-size="18" font-weight="900" text-anchor="middle" fill="#78350F">BREAD</text>
+  <text x="120" y="166" font-family="Segoe UI,Arial" font-size="11" font-weight="800" text-anchor="middle" fill="#92400E">WHOLE WHEAT 400 g</text>
+</svg>

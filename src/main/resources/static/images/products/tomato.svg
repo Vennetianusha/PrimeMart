@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#FFEDD5"/>
+  <ellipse cx="120" cy="96" rx="54" ry="44" fill="#EF4444"/>
+  <ellipse cx="98" cy="80" rx="10" ry="14" transform="rotate(25 98 80)" fill="#FCA5A5" opacity="0.6"/>
+  <path d="M120 46 L126 58 L142 56 L129 65 L134 78 L120 68 L106 78 L111 65 L98 56 L114 58 Z" fill="#15803D"/>
+  <text x="120" y="164" font-family="Segoe UI,Arial" font-size="13" font-weight="900" text-anchor="middle" fill="#9A3412">HYBRID TOMATOES</text>
+</svg>

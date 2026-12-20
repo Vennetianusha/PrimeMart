@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#FEE2E2"/>
+  <rect x="44" y="66" width="136" height="48" rx="10" fill="#DC2626"/>
+  <rect x="180" y="78" width="22" height="24" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+  <text x="112" y="96" font-family="Segoe UI,Arial" font-size="16" font-weight="900" text-anchor="middle" fill="#FFFFFF">ORAL CARE</text>
+  <text x="120" y="148" font-family="Segoe UI,Arial" font-size="12" font-weight="800" text-anchor="middle" fill="#991B1B">TOOTHPASTE 200 g</text>
+</svg>

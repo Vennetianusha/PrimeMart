@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#F3E8FF"/>
+  <path d="M120 26 C128 48 168 62 166 106 C164 134 142 146 120 146 C98 146 76 134 74 106 C72 62 112 48 120 26 Z" fill="#9333EA"/>
+  <path d="M120 40 C136 58 148 76 146 108 C144 126 132 138 120 138 C108 138 96 126 94 108 C92 76 104 58 120 40 Z" fill="#C084FC" opacity="0.55"/>
+  <text x="120" y="166" font-family="Segoe UI,Arial" font-size="13" font-weight="900" text-anchor="middle" fill="#581C87">RED ONIONS 2 KG</text>
+</svg>

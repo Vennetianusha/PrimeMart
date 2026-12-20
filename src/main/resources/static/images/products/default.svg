@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#EFF6FF"/>
+  <rect x="64" y="34" width="112" height="112" rx="20" fill="#0B2545"/>
+  <text x="120" y="96" font-family="Segoe UI,Arial" font-size="30" font-weight="900" text-anchor="middle" fill="#F97316">PM</text>
+  <text x="120" y="126" font-family="Segoe UI,Arial" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">PRIMEMART</text>
+</svg>

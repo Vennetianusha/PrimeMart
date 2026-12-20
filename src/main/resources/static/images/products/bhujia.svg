@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#FFEDD5"/>
+  <rect x="70" y="28" width="100" height="124" rx="14" fill="#EA580C"/>
+  <rect x="82" y="48" width="76" height="58" rx="10" fill="#FFF7ED"/>
+  <path d="M92 78 Q106 64 120 78 T148 78" stroke="#D97706" stroke-width="5" fill="none"/>
+  <path d="M92 92 Q106 78 120 92 T148 92" stroke="#B45309" stroke-width="4" fill="none"/>
+  <text x="120" y="132" font-family="Segoe UI,Arial" font-size="13" font-weight="900" text-anchor="middle" fill="#FFFFFF">ALOO BHUJIA</text>
+</svg>

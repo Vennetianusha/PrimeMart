@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#CCFBF1"/>
+  <polygon points="74,78 120,54 166,78 120,102" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <polygon points="74,78 120,102 120,136 74,112" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
+  <polygon points="166,78 120,102 120,136 166,112" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+  <text x="120" y="162" font-family="Segoe UI,Arial" font-size="13" font-weight="900" text-anchor="middle" fill="#115E59">MALAI PANEER</text>
+</svg>

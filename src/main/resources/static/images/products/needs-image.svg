@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="92" y="48" width="56" height="44" rx="8" fill="#E2E8F0"/>
+  <circle cx="109" cy="64" r="5" fill="#94A3B8"/>
+  <path d="M98 84 L114 68 L126 80 L134 73 L144 84 Z" fill="#94A3B8"/>
+  <text x="120" y="118" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#475569">IMAGE PENDING</text>
+  <text x="120" y="136" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle" fill="#94A3B8">Upload in Admin → Products</text>
+</svg>

@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#FFEDD5"/>
+  <polygon points="82,42 120,24 158,42" fill="#EA580C"/>
+  <rect x="82" y="42" width="76" height="108" rx="8" fill="#FB923C"/>
+  <circle cx="120" cy="90" r="26" fill="#FACC15"/>
+  <circle cx="120" cy="90" r="18" fill="#EA580C"/>
+  <text x="120" y="138" font-family="Segoe UI,Arial" font-size="12" font-weight="900" text-anchor="middle" fill="#FFFFFF">FRUIT JUICE</text>
+</svg>

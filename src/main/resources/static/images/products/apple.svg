@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#FEE2E2"/>
+  <path d="M120 42 Q126 24 142 26" stroke="#78350F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="138" cy="36" rx="14" ry="7" transform="rotate(-25 138 36)" fill="#16A34A"/>
+  <path d="M120 52 C148 38 176 64 166 108 C158 140 136 150 120 142 C104 150 82 140 74 108 C64 64 92 38 120 52 Z" fill="#DC2626"/>
+  <ellipse cx="98" cy="78" rx="8" ry="18" transform="rotate(18 98 78)" fill="#FCA5A5" opacity="0.7"/>
+  <text x="120" y="166" font-family="Segoe UI,Arial" font-size="13" font-weight="900" text-anchor="middle" fill="#991B1B">SHIMLA APPLES</text>
+</svg>

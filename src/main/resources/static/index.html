@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PrimeMart – Smart Shopping. Great Savings.</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="/css/primemart.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header / Navigation -->
+<nav class="navbar navbar-expand-lg pm-navbar sticky-top py-2">
+    <div class="container">
+        <a class="navbar-brand pm-brand" href="/">
+            <span class="bg-success rounded-3 px-2 py-1 fs-5"><i class="bi bi-cart4 text-white"></i></span>
+            <span>
+                Prime<span class="brand-accent">Mart</span>
+                <span class="pm-brand-tag">Smart Shopping. Great Savings.</span>
+            </span>
+        </a>
+
+        <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <i class="bi bi-list text-white fs-4"></i>
+        </button>
+
+        <div class="collapse navbar-collapse gap-3" id="mainNav">
+            <form class="d-flex flex-grow-1 mx-lg-4 my-2 my-lg-0" id="searchForm" style="max-width: 500px;">
+                <input class="form-control pm-search-input" type="search" id="searchInput"
+                       placeholder="Search atta, milk, snacks, brands or SKU...">
+                <button class="btn pm-search-btn" type="submit"><i class="bi bi-search"></i></button>
+            </form>
+
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+                <li class="nav-item"><a class="nav-link pm-nav-btn" href="#categoriesSection"><i class="bi bi-grid me-1"></i>Categories</a></li>
+                <li class="nav-item"><a class="nav-link pm-nav-btn" href="#offersSection"><i class="bi bi-tags me-1"></i>Offers</a></li>
+                <li class="nav-item">
+                    <button class="btn pm-nav-btn position-relative" onclick="openCustomerPanel('wishlist')">
+                        <i class="bi bi-heart me-1"></i>Wishlist
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="btn pm-nav-btn position-relative" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer">
+                        <i class="bi bi-bag-check me-1"></i>Cart
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark" id="cartBadge">0</span>
+                    </button>
+                </li>
+                <li class="nav-item dropdown">
+                    <button class="btn btn-light btn-sm fw-semibold rounded-pill px-3 ms-lg-2 dropdown-toggle"
+                            data-bs-toggle="dropdown" id="accountMenuBtn">
+                        <i class="bi bi-person-circle me-1"></i>Account
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end shadow border-0 rounded-3" id="accountDropdown">
+                        <li><button class="dropdown-item" onclick="openAuthModal('login', 'CUSTOMER')"><i class="bi bi-box-arrow-in-right me-2 text-success"></i>Customer Login</button></li>
+                        <li><button class="dropdown-item" onclick="openAuthModal('register', 'CUSTOMER')"><i class="bi bi-person-plus me-2 text-primary"></i>Customer Registration</button></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="/admin/index.html"><i class="bi bi-shield-lock me-2 text-navy"></i>Admin Login</a></li>
+                        <li><a class="dropdown-item" href="/staff/index.html"><i class="bi bi-person-badge me-2 text-warning"></i>Staff Login</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-4">
+    <!-- Hero Section -->
+    <section class="pm-hero mb-4">
+        <div class="row align-items-center">
+            <div class="col-lg-8 position-relative" style="z-index: 2;">
+                <span class="pm-hero-badge"><i class="bi bi-lightning-charge-fill text-warning"></i> Fresh Daily Deals &amp; Smart In-Store Locator</span>
+                <h1 class="display-5 fw-bold mb-3">Everything You Need, All in One Place.</h1>
+                <p class="lead text-white-50 mb-4" style="max-width: 580px;">
+                    Discover great products, exciting offers and smarter shopping with PrimeMart.
+                    Check live recorded stock, exact aisle locations, and stay on budget as you shop.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="#productsSection" class="btn pm-btn-accent btn-lg px-4"><i class="bi bi-cart-plus me-2"></i>Shop Now</a>
+                    <a href="#offersSection" class="btn btn-outline-light btn-lg px-4"><i class="bi bi-percent me-2"></i>Explore Offers</a>
+                </div>
+            </div>
+            <div class="col-lg-4 d-none d-lg-block text-end position-relative" style="z-index: 2;">
+                <div class="bg-white bg-opacity-10 border border-white border-opacity-25 rounded-4 p-4 text-start">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="bg-warning text-dark rounded-3 p-2 fs-4"><i class="bi bi-geo-alt-fill"></i></div>
+                        <div>
+                            <div class="fw-bold">Find Any Shelf Fast</div>
+                            <small class="text-white-50">Floor • Aisle • Side • Rack • Shelf</small>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="bg-success text-white rounded-3 p-2 fs-4"><i class="bi bi-wallet2"></i></div>
+                        <div>
+                            <div class="fw-bold">Smart Budget Assistant</div>
+                            <small class="text-white-50">Real-time cart spend tracker</small>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="bg-info text-dark rounded-3 p-2 fs-4"><i class="bi bi-patch-check-fill"></i></div>
+                        <div>
+                            <div class="fw-bold">Verified Offers</div>
+                            <small class="text-white-50">Auto-applied at checkout</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Feature Strip -->
+    <section class="mb-4">
+        <div class="row g-2">
+            <div class="col-6 col-md-3"><div class="bg-white border rounded-3 p-3 d-flex align-items-center gap-2 shadow-sm h-100"><i class="bi bi-geo-alt-fill text-danger fs-4"></i><div><div class="fw-bold small">Exact Shelf Locator</div><div class="text-muted" style="font-size:0.73rem;">Floor • Aisle • Rack • Shelf</div></div></div></div>
+            <div class="col-6 col-md-3"><div class="bg-white border rounded-3 p-3 d-flex align-items-center gap-2 shadow-sm h-100"><i class="bi bi-wallet2 text-success fs-4"></i><div><div class="fw-bold small">Smart Budget Guard</div><div class="text-muted" style="font-size:0.73rem;">Live cart spend tracker</div></div></div></div>
+            <div class="col-6 col-md-3"><div class="bg-white border rounded-3 p-3 d-flex align-items-center gap-2 shadow-sm h-100"><i class="bi bi-patch-check-fill text-primary fs-4"></i><div><div class="fw-bold small">Auto-Applied Offers</div><div class="text-muted" style="font-size:0.73rem;">Verified on backend</div></div></div></div>
+            <div class="col-6 col-md-3"><div class="bg-white border rounded-3 p-3 d-flex align-items-center gap-2 shadow-sm h-100"><i class="bi bi-shield-check text-warning fs-4"></i><div><div class="fw-bold small">Instant Invoices</div><div class="text-muted" style="font-size:0.73rem;">Simulated safe checkout</div></div></div></div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categoriesSection" class="mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="fw-bold mb-0"><i class="bi bi-grid-3x3-gap-fill text-success me-2"></i>Shop by Category</h4>
+            <button class="btn btn-sm btn-outline-secondary" onclick="selectCategory(null)">View All</button>
+        </div>
+        <div class="d-flex gap-2 overflow-auto pb-2" id="categoryStrip">
+            <div class="text-muted small">Loading categories...</div>
+        </div>
+    </section>
+
+    <!-- Active Offers -->
+    <section id="offersSection" class="mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="fw-bold mb-0"><i class="bi bi-fire text-warning me-2"></i>Hot Offers &amp; Discounts</h4>
+            <span class="badge bg-warning-subtle text-warning-emphasis px-3 py-2 rounded-pill">Auto-applied on backend</span>
+        </div>
+        <div class="row g-3" id="offersGrid">
+            <div class="col-12 text-muted small">Loading active offers...</div>
+        </div>
+    </section>
+
+    <!-- Trending & Featured Picks (Live DB) -->
+    <section id="featuredSection" class="mb-4 d-none">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="fw-bold mb-0"><i class="bi bi-star-fill text-warning me-2"></i>Featured &amp; Trending</h4>
+            <a href="#productsSection" class="btn btn-sm btn-outline-primary">Browse All</a>
+        </div>
+        <div class="row g-3" id="featuredGrid"></div>
+    </section>
+
+    <!-- Product Filters & Grid -->
+    <section id="productsSection" class="mb-5">
+        <div class="card border-0 shadow-sm rounded-4 p-3 mb-3">
+            <div class="row g-2 align-items-end">
+                <div class="col-md-4">
+                    <label class="form-label small fw-semibold text-muted mb-1">Active Filter</label>
+                    <div id="activeFilterLabel" class="fw-semibold text-primary">All Products</div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <label class="form-label small fw-semibold text-muted mb-1">Min Price (₹)</label>
+                    <input type="number" class="form-control form-control-sm" id="minPriceInput" placeholder="0" min="0">
+                </div>
+                <div class="col-6 col-md-2">
+                    <label class="form-label small fw-semibold text-muted mb-1">Max Price (₹)</label>
+                    <input type="number" class="form-control form-control-sm" id="maxPriceInput" placeholder="1000" min="0">
+                </div>
+                <div class="col-6 col-md-2">
+                    <div class="form-check mt-3">
+                        <input class="form-check-input" type="checkbox" id="inStockOnly">
+                        <label class="form-check-label small fw-semibold" for="inStockOnly">In Stock Only</label>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2 d-flex gap-1">
+                    <button class="btn pm-btn-navy btn-sm flex-grow-1" onclick="loadProducts()">Apply</button>
+                    <button class="btn btn-outline-secondary btn-sm" onclick="resetFilters()" title="Reset"><i class="bi bi-arrow-counterclockwise"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="fw-bold mb-0"><i class="bi bi-basket-fill text-primary me-2"></i>Hypermarket Catalogue</h4>
+            <span class="text-muted small" id="productCountLabel">0 items</span>
+        </div>
+
+        <div class="row g-3" id="productsGrid">
+            <div class="col-12 text-center py-5 text-muted">
+                <div class="spinner-border text-success mb-2" role="status"></div>
+                <div>Loading products from PrimeMart database...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recently Viewed -->
+    <section id="recentSection" class="mb-5 d-none">
+        <h5 class="fw-bold mb-3"><i class="bi bi-clock-history text-secondary me-2"></i>Recently Viewed</h5>
+        <div class="row g-3" id="recentGrid"></div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-dark text-white-50 py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div>
+            <strong class="text-white">PrimeMart</strong> – Smart Hypermarket Management &amp; Shopping Platform
+            <div class="small">Simulated checkout environment for portfolio demonstration. No real money is transferred.</div>
+        </div>
+        <div class="d-flex gap-3 small">
+            <a href="/admin/index.html" class="text-white-50 text-decoration-none">Admin Portal</a>
+            <a href="/staff/index.html" class="text-white-50 text-decoration-none">Staff Portal</a>
+            <a href="#productsSection" class="text-white-50 text-decoration-none">Catalogue</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Offcanvas Cart & Smart Budget Shopping Assistant -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartDrawer" style="width: 420px; max-width: 100vw;">
+    <div class="offcanvas-header text-white" style="background: var(--pm-navy);">
+        <h5 class="offcanvas-title fw-bold"><i class="bi bi-bag-check-fill me-2 text-warning"></i>Your Smart Cart</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-3">
+        <!-- Budget Assistant -->
+        <div class="pm-budget-box" id="budgetBox">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="fw-bold small"><i class="bi bi-wallet2 text-success me-1"></i>Smart Budget Assistant</span>
+                <div class="input-group input-group-sm" style="width: 145px;">
+                    <span class="input-group-text">₹</span>
+                    <input type="number" class="form-control" id="budgetInput" min="0" step="100" value="2000">
+                    <button class="btn btn-outline-primary" type="button" onclick="saveBudget()">Set</button>
+                </div>
+            </div>
+            <div class="progress mb-2" style="height: 10px;">
+                <div class="progress-bar bg-success" id="budgetProgressBar" style="width: 0%;"></div>
+            </div>
+            <div class="d-flex justify-content-between small">
+                <span>Cart Total: <strong id="budgetCartTotal">₹0.00</strong></span>
+                <span id="budgetStatusText" class="fw-semibold text-success">Remaining: ₹2,000.00</span>
+            </div>
+            <div id="overBudgetAlert" class="alert alert-danger py-1 px-2 mt-2 mb-0 small d-none">
+                <i class="bi bi-exclamation-triangle-fill me-1"></i>
+                <span id="overBudgetText"></span>
+            </div>
+        </div>
+
+        <!-- Cart Items -->
+        <div class="flex-grow-1 overflow-auto" id="cartItemsContainer"></div>
+
+        <!-- Totals & Checkout -->
+        <div class="border-top pt-3">
+            <div class="d-flex justify-content-between small mb-1"><span>Subtotal</span><span id="cartSubtotal">₹0.00</span></div>
+            <div class="d-flex justify-content-between small mb-1 text-success"><span>Offer Discounts</span><span id="cartDiscount">-₹0.00</span></div>
+            <div class="d-flex justify-content-between small mb-2 text-muted"><span>GST (5%)</span><span id="cartTax">₹0.00</span></div>
+            <div class="d-flex justify-content-between fw-bold fs-5 mb-3"><span>Total</span><span id="cartTotal">₹0.00</span></div>
+            <button class="btn pm-btn-primary w-100 py-2 fw-bold" id="proceedCheckoutBtn" onclick="startCheckout()">
+                <i class="bi bi-lock-fill me-1"></i>Proceed to Checkout
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Product Details Modal -->
+<div class="modal fade" id="productDetailModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4 border-0 shadow">
+            <div class="modal-header border-0">
+                <h5 class="modal-title fw-bold" id="pdName">Product Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="pdBody"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Auth Modal (Customer Login / Registration) -->
+<div class="modal fade" id="authModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content rounded-4 border-0 shadow">
+            <div class="modal-header text-white rounded-top-4" style="background: var(--pm-navy);">
+                <h5 class="modal-title fw-bold" id="authModalTitle">Customer Login</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-4">
+                <ul class="nav nav-pills nav-fill mb-3" id="authTabs">
+                    <li class="nav-item"><button class="nav-link active" id="tabLoginBtn" onclick="switchAuthTab('login')">Login</button></li>
+                    <li class="nav-item"><button class="nav-link" id="tabRegisterBtn" onclick="switchAuthTab('register')">Register</button></li>
+                </ul>
+                <form id="loginForm">
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Email Address</label>
+                        <input type="email" class="form-control" id="loginEmail" required placeholder="you@example.com">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Password</label>
+                        <input type="password" class="form-control" id="loginPassword" required placeholder="Enter password">
+                    </div>
+                    <button type="submit" class="btn pm-btn-primary w-100 py-2">Sign In</button>
+                    <div class="text-muted small text-center mt-2">New to PrimeMart? Switch to <strong>Register</strong> to create your own account.</div>
+                </form>
+                <form id="registerForm" class="d-none">
+                    <div class="row g-2">
+                        <div class="col-12">
+                            <label class="form-label small fw-semibold">Full Name</label>
+                            <input type="text" class="form-control" id="regName" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold">Email</label>
+                            <input type="email" class="form-control" id="regEmail" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold">Phone</label>
+                            <input type="text" class="form-control" id="regPhone" placeholder="+91-...">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold">Password (min 6 chars)</label>
+                            <input type="password" class="form-control" id="regPassword" required minlength="6" placeholder="Create password">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold">Confirm Password</label>
+                            <input type="password" class="form-control" id="regConfirmPassword" required minlength="6" placeholder="Confirm password">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small fw-semibold">Address</label>
+                            <input type="text" class="form-control" id="regAddress" placeholder="Flat, Street, Area">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold">City</label>
+                            <input type="text" class="form-control" id="regCity" value="Bengaluru">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold">Pincode</label>
+                            <input type="text" class="form-control" id="regPincode" placeholder="560001">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn pm-btn-primary w-100 py-2 mt-3">Create PrimeMart Account</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Checkout & Payment Modal -->
+<div class="modal fade" id="checkoutModal" tabindex="-1" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content rounded-4 border-0 shadow">
+            <div class="modal-header text-white rounded-top-4" style="background: var(--pm-navy);">
+                <h5 class="modal-title fw-bold"><i class="bi bi-credit-card-2-front me-2 text-warning"></i>Secure Checkout</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-4" id="checkoutBody"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Customer Account Panel Modal (Orders / Wishlist / Shopping Lists / Profile) -->
+<div class="modal fade" id="customerPanelModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content rounded-4 border-0 shadow">
+            <div class="modal-header text-white rounded-top-4" style="background: var(--pm-navy);">
+                <h5 class="modal-title fw-bold"><i class="bi bi-person-badge me-2 text-warning"></i>My PrimeMart Account</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <ul class="nav nav-tabs mb-3" id="cpTabs">
+                    <li class="nav-item"><button class="nav-link active" data-tab="orders" onclick="switchCustomerTab('orders')">Orders</button></li>
+                    <li class="nav-item"><button class="nav-link" data-tab="wishlist" onclick="switchCustomerTab('wishlist')">Wishlist</button></li>
+                    <li class="nav-item"><button class="nav-link" data-tab="lists" onclick="switchCustomerTab('lists')">Shopping Lists</button></li>
+                    <li class="nav-item"><button class="nav-link" data-tab="profile" onclick="switchCustomerTab('profile')">Profile</button></li>
+                </ul>
+                <div id="cpContent"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Report Missing Product Modal -->
+<div class="modal fade" id="reportModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content rounded-4 border-0 shadow">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold"><i class="bi bi-flag text-danger me-2"></i>Report Shelf Issue</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <form id="reportForm">
+                <div class="modal-body">
+                    <input type="hidden" id="reportProductId">
+                    <div class="mb-2 small text-muted" id="reportProductLabel"></div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Issue Type</label>
+                        <select class="form-select" id="reportType">
+                            <option value="MISSING_FROM_SHELF">Product Not Found on Shelf</option>
+                            <option value="WRONG_LOCATION">Incorrect Location Listed</option>
+                            <option value="LOW_SHELF_STOCK">Low Shelf Stock</option>
+                            <option value="DAMAGED_PRODUCT">Damaged Product</option>
+                            <option value="PRICE_MISMATCH">Price Mismatch</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Expected Location</label>
+                        <input type="text" class="form-control" id="reportExpectedLoc" readonly>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Details</label>
+                        <textarea class="form-control" id="reportDesc" rows="3" required placeholder="Briefly describe what you noticed on the shelf..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-danger">Submit Report</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/customer.js"></script>
+</body>
+</html>

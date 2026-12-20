@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#ECFCCB"/>
+  <rect x="106" y="22" width="28" height="18" rx="4" fill="#15803D"/>
+  <path d="M90 40 L150 40 L158 148 Q120 158 82 148 Z" fill="#65A30D"/>
+  <circle cx="120" cy="96" r="24" fill="#FACC15"/>
+  <text x="120" y="101" font-family="Segoe UI,Arial" font-size="11" font-weight="900" text-anchor="middle" fill="#3F6212">LEMON</text>
+</svg>

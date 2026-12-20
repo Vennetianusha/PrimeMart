@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#DCFCE7"/>
+  <rect x="74" y="34" width="92" height="114" rx="10" fill="#166534"/>
+  <path d="M120 56 C100 72 100 94 120 106 C140 94 140 72 120 56 Z" fill="#4ADE80"/>
+  <text x="120" y="132" font-family="Segoe UI,Arial" font-size="16" font-weight="900" text-anchor="middle" fill="#FEF08A">GOLD TEA</text>
+</svg>

@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#DBEAFE"/>
+  <polygon points="86,44 120,24 154,44" fill="#1D4ED8"/>
+  <rect x="82" y="44" width="76" height="108" rx="6" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3"/>
+  <rect x="82" y="44" width="76" height="28" fill="#1D4ED8"/>
+  <path d="M120 84 C108 100 108 112 120 122 C132 112 132 100 120 84 Z" fill="#60A5FA"/>
+  <text x="120" y="63" font-family="Segoe UI,Arial" font-size="13" font-weight="900" text-anchor="middle" fill="#FFFFFF">MILK</text>
+  <text x="120" y="142" font-family="Segoe UI,Arial" font-size="11" font-weight="800" text-anchor="middle" fill="#1E3A8A">TONED 1 L</text>
+</svg>

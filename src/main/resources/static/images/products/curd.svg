@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#E0F2FE"/>
+  <ellipse cx="120" cy="60" rx="52" ry="14" fill="#0284C7"/>
+  <path d="M68 60 L80 132 Q120 144 160 132 L172 60 Z" fill="#FFFFFF" stroke="#0284C7" stroke-width="3"/>
+  <text x="120" y="106" font-family="Segoe UI,Arial" font-size="18" font-weight="900" text-anchor="middle" fill="#0369A1">CURD</text>
+  <text x="120" y="162" font-family="Segoe UI,Arial" font-size="12" font-weight="800" text-anchor="middle" fill="#075985">CLASSIC DAHI 400 g</text>
+</svg>

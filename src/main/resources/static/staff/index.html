@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PrimeMart Staff – Store Operations Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="/css/primemart.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Staff Login View -->
+<div id="staffLoginView" class="min-vh-100 d-flex align-items-center justify-content-center p-3"
+     style="background: linear-gradient(135deg, #0B2545 0%, #166534 100%);">
+    <div class="card border-0 shadow-lg rounded-4 p-4" style="max-width: 420px; width: 100%;">
+        <div class="text-center mb-3">
+            <div class="bg-success bg-opacity-10 text-success rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width:60px;height:60px;">
+                <i class="bi bi-person-badge-fill fs-2"></i>
+            </div>
+            <h4 class="fw-bold mb-0">PrimeMart Staff Portal</h4>
+            <p class="text-muted small">Store operations, POS sales &amp; shelf management</p>
+        </div>
+        <form id="staffLoginForm">
+            <div class="mb-3">
+                <label class="form-label small fw-semibold">Staff Login ID</label>
+                <input type="text" class="form-control" id="staffEmail" required placeholder="Enter your staff login ID" autocomplete="username">
+            </div>
+            <div class="mb-3">
+                <label class="form-label small fw-semibold">Password</label>
+                <input type="password" class="form-control" id="staffPassword" required placeholder="Enter your password">
+            </div>
+            <button type="submit" class="btn pm-btn-primary w-100 py-2 fw-semibold">Sign In to Staff Dashboard</button>
+        </form>
+        <div class="text-muted small text-center mt-3">
+            Staff accounts are created by the Admin inside the Admin Dashboard.
+        </div>
+        <a href="/" class="text-center small text-decoration-none mt-1"><i class="bi bi-arrow-left me-1"></i>Back to Public Storefront</a>
+    </div>
+</div>
+
+<!-- Staff Dashboard Shell -->
+<div id="staffAppView" class="d-none d-lg-flex">
+    <aside class="pm-sidebar d-flex flex-column py-3">
+        <div class="px-3 mb-4">
+            <a href="/" class="text-white text-decoration-none d-flex align-items-center gap-2">
+                <span class="bg-warning text-dark rounded-3 px-2 py-1"><i class="bi bi-shop"></i></span>
+                <div>
+                    <div class="fw-bold fs-5 lh-1">Prime<span style="color:#F97316">Mart</span></div>
+                    <small class="text-white-50" style="font-size:0.7rem;">STAFF OPERATIONS</small>
+                </div>
+            </a>
+        </div>
+        <nav class="nav flex-column flex-grow-1" id="staffNav">
+            <a class="nav-link active" data-section="dashboard"><i class="bi bi-speedometer2"></i>Dashboard</a>
+            <a class="nav-link" data-section="products"><i class="bi bi-box-seam"></i>Products</a>
+            <a class="nav-link" data-section="customers"><i class="bi bi-people"></i>Customers</a>
+            <a class="nav-link" data-section="newsale"><i class="bi bi-cash-register"></i>New Sale</a>
+            <a class="nav-link" data-section="sales"><i class="bi bi-receipt"></i>Sales History</a>
+            <a class="nav-link" data-section="inventory"><i class="bi bi-clipboard-check"></i>Inventory</a>
+            <a class="nav-link" data-section="shelf"><i class="bi bi-bookshelf"></i>Shelf Availability</a>
+            <a class="nav-link" data-section="reports"><i class="bi bi-flag"></i>Missing Product Reports</a>
+            <a class="nav-link" data-section="replenish"><i class="bi bi-arrow-repeat"></i>Replenishment Requests</a>
+        </nav>
+        <div class="px-3 pt-3 border-top border-white border-opacity-10">
+            <div class="small text-white-50 mb-2 text-truncate" id="staffUserLabel"></div>
+            <button class="btn btn-outline-light btn-sm w-100" onclick="staffLogout()"><i class="bi bi-box-arrow-right me-1"></i>Logout</button>
+        </div>
+    </aside>
+
+    <main class="flex-grow-1 p-4" style="min-width:0;">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h3 class="fw-bold mb-0" id="staffPageTitle">Staff Operations Dashboard</h3>
+                <small class="text-muted">Manage daily sales, recorded stock, and shelf availability</small>
+            </div>
+            <div class="d-flex gap-2">
+                <button class="btn btn-outline-secondary btn-sm" onclick="const act=document.querySelector('#staffNav .nav-link.active'); if(act) loadStaffSection(act.dataset.section);"><i class="bi bi-arrow-clockwise me-1"></i>Refresh</button>
+                <a href="/" class="btn btn-outline-success btn-sm"><i class="bi bi-shop me-1"></i>View Storefront</a>
+            </div>
+        </div>
+        <div id="staffContent"></div>
+    </main>
+</div>
+
+<!-- Staff Detail / Invoice Modal -->
+<div class="modal fade" id="staffModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content rounded-4 border-0 shadow">
+            <div class="modal-header text-white rounded-top-4" style="background: var(--pm-navy);">
+                <h5 class="modal-title fw-bold" id="staffModalTitle">Details</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-4" id="staffModalBody"></div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/staff.js"></script>
+</body>
+</html>

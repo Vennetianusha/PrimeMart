@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#FEF9C3"/>
+  <path d="M72 48 Q68 124 152 136 Q106 116 92 50 Z" fill="#EAB308"/>
+  <path d="M90 42 Q88 118 172 128 Q126 108 112 44 Z" fill="#FACC15"/>
+  <path d="M108 38 Q112 110 186 114 Q142 96 126 40 Z" fill="#FDE047"/>
+  <rect x="74" y="34" width="56" height="10" rx="4" fill="#78350F" transform="rotate(-12 102 39)"/>
+  <text x="120" y="164" font-family="Segoe UI,Arial" font-size="13" font-weight="900" text-anchor="middle" fill="#854D0E">FRESH BANANAS</text>
+</svg>
